@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Real Time Driver Drowsiness and Fatigue Detection: A Comparative Analysis of Vision-Based Landmark Deep Learning Analysis"
+type: report
+authors:
+  - family-names: Dixit
+    given-names: Srishti
+    affiliation: "Banasthali Vidyapith, Rajasthan, India"
+repository-code: "https://github.com/Srishti536/driver-drowsiness-detection-research"
+keywords:
+  - driver drowsiness detection
+  - computer vision
+  - facial landmarks
+  - eye aspect ratio
+  - MobileNet
+  - real-time systems
